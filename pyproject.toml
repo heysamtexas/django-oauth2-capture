@@ -31,8 +31,8 @@ dependencies = [
 [project.optional-dependencies]
 
 dev = [
-    "ruff==0.15.11",
-    "pre-commit==4.6.0",
+    "ruff==0.15.22",
+    "pre-commit==4.6.1",
     "coverage[toml]>=7.4,<7.14",
 ]
 
